@@ -5,7 +5,7 @@
 [![reward](https://make.fun/badge/news-image-20261204/bjh33396fan-hash/news-image-1204/reward.svg)](https://make.fun/c/news-image-20261204)
 
 One 1024×1024 front page summing up the world's news on Friday 4 December 2026:
-25 stories from six continents — 3 lead cards, 10 illustrated cards and 12 briefs —
+23 stories from six continents — 3 lead cards, 10 illustrated cards and 10 briefs —
 each checked to have happened or been first reported that day, each tagged
 CONFIRMED, OFFICIAL, CLAIM or TODAY, plus a map and a date check of the
 3 December stories left out.
